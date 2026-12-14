@@ -46,12 +46,12 @@ Total: **5,165** lines of code across **55** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 2 | 0 | 1 | 0 | 4 |
-| last60d | 2026-10-14 | 1 | 2 | 0 | 1 | 0 | 4 |
-| 90d | 2026-09-14 | 1 | 2 | 0 | 1 | 0 | 4 |
-| last180d | 2026-06-16 | 2 | 5 | 0 | 2 | 0 | 7 |
-| 360d | 2025-12-18 | 3 | 11 | 0 | 2 | 0 | 22 |
-| last720d | 2024-12-23 | 25 | 160 | 0 | 37 | 5 | 733 |
+| 30d | 2026-11-14 | 1 | 2 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-15 | 1 | 2 | 0 | 1 | 0 | 4 |
+| 90d | 2026-09-15 | 1 | 2 | 0 | 1 | 0 | 4 |
+| last180d | 2026-06-17 | 2 | 5 | 0 | 2 | 0 | 7 |
+| 360d | 2025-12-19 | 3 | 11 | 0 | 2 | 0 | 22 |
+| last720d | 2024-12-24 | 25 | 160 | 0 | 37 | 5 | 713 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for braindrop lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:13:56Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:08:46Z._
